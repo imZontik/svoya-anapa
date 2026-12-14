@@ -166,8 +166,8 @@ function openSeason(index){
   <h2 id="modal-heading">${s.title}</h2><p>${s.text}</p>
   ${s.ids.map(id=>smallCard(byId(id))).join('')}</div>`);
 }
-const portrait = id => `<span class="portrait" data-portrait="${id}">
-  <img loading="lazy" src="assets/people/${id}.jpg" alt="">
+const portrait = id => `<span class="portrait">
+  <img src="assets/people/${id}.jpg?v=2" width="320" height="360" alt="">
 </span>`;
 $('.profiles').innerHTML=Object.entries(people).map(([id,p])=>`
   <button class="profile" data-person="${id}" aria-haspopup="dialog">
